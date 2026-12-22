@@ -38,6 +38,7 @@ Kindly note that IPARHO TV is not an official part of the media player you are r
         <source>https://repo.elarepo.org/</source>
         <website>https://repo.elarepo.org/</website>
         <news>+ [COLOR green]2.0.19[/COLOR]
+- Live TV: channels sent in several qualities (STAR, SKAI, MEGA, ALPHA...) open much faster - one quality is chosen first, instead of Kodi loading a piece of each
 - TV guide: "PVR manager is starting up 0%" repairs itself when Kodi starts or this update is installed, without running the setup again
 - TV guide: the setup now reports success only once Kodi shows the channels, and says what to send when it does not
 + [COLOR green]2.0.18[/COLOR]
