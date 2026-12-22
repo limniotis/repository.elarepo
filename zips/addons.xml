@@ -40,7 +40,7 @@ Kindly note that IPARHO TV is not an official part of the media player you are r
         <news>+ [COLOR green]2.0.18[/COLOR]
 - TV guide (IPTV Simple): setup no longer leaves Kodi stuck at "PVR manager is starting up" - the client is stopped, configured and started again
 - TV guide: channels are played by name with today's links and try their other streams; run "Set up Live TV in the TV guide" once more to get this
-- Live TV: new default view "Popular first" - ERT, SKAI, OPEN, ANT1, MEGA, STAR, SIGMA, then the rest A-Z; "All Channels" stays plain A-Z
+- Live TV: new default view "Popular first" - ERT, SKAI, OPEN, ANT1, MEGA, STAR, SIGMA, 4E, Ecclesia, RIK, then the rest A-Z; "All Channels" stays plain A-Z
 - Live TV: closing a stalled channel no longer freezes for up to a minute (plain HLS channels use Kodi's own player)
 - Live TV: a channel's streams are checked side by side, so dead ones no longer add up to 8 seconds each
 + [COLOR green]2.0.17[/COLOR]
