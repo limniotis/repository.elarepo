@@ -19,6 +19,7 @@ installs, which crash without them.
 """
 
 import json
+import re
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -77,6 +78,11 @@ def fetch_channels():
     raise SystemExit("no usable channel list upstream; keeping the committed one")
 
 
+def is_radio(name, removed):
+    """A radio station by its name, or one listed under 'remove' in overrides.json."""
+    return bool(re.search(r"\b(RADIO|FM)\b", name.upper())) or name.upper().strip() in removed
+
+
 def best_first(channels, probe=reachable):
     """Order each channel's streams: answering ones first, then non-DRM; ties keep upstream's order."""
     streams = [s for c in channels for s in c["streams"]]
@@ -111,7 +117,8 @@ def display_name(extinf):
 
 
 def apply_overrides(m3u_text, overrides):
-    entries = list(m3u_entries(m3u_text))
+    removed = {name.upper() for name in overrides.get("remove", [])}
+    entries = [e for e in m3u_entries(m3u_text) if not is_radio(display_name(e[0]), removed)]
 
     # replace: swap the URL of an existing channel with the first working candidate
     replace = overrides.get("replace", {})
@@ -155,6 +162,9 @@ def main():
 
     print("Fetching channel JSON...")
     channels = fetch_channels()
+    removed = {name.upper() for name in overrides.get("remove", [])}
+    print("    removed:", [c["name"] for c in channels["channels"] if is_radio(c["name"], removed)])
+    channels["channels"] = [c for c in channels["channels"] if not is_radio(c["name"], removed)]
     best_first(channels["channels"])
     with open(HERE + "/gr_ch.json", "w", encoding="utf-8") as handle:
         json.dump(channels, handle, ensure_ascii=False, indent=1)

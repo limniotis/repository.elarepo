@@ -15,6 +15,10 @@ assert [s["url"] for s in CHANNEL["streams"]] == ["http://ok", "http://drm", "ht
 assert (CHANNEL["url"], CHANNEL["headers"], CHANNEL["drm"]) == (["http://ok"], {"Referer": "r"}, None)
 assert CHANNEL["website"] == "None"
 
+assert [u.is_radio(n, {"ONAR TV"}) for n in ("ERT 90S RADIO", "Klik FM", "ONAR TV", "RADIOFONO", "KISS TV")] == [
+    True, True, True, False, False]
+assert "KLIK FM" not in u.apply_overrides("#EXTM3U\n#EXTINF:-1,KLIK FM\nhttp://a\n#EXTINF:-1,ERT 1\nhttp://b\n", {})
+
 # An unknown format is skipped for the next source, and fails the run when nothing is left.
 answers = {u.API_JSON: '{"updated": "x", "channels": [{"name": "n", "sources": []}]}',
            u.GIST_JSON: '{"updated": "y", "channels": [{"name": "n", "streams": [{"url": "z"}]}]}'}
