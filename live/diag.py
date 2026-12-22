@@ -1,23 +1,21 @@
-import json, re, time, urllib.request
+import json, os, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin
+from urllib.parse import urlencode, urljoin
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import linkcheck_diag as lc
 C = json.load(open("live/gr_ch.json", encoding="utf-8"))["channels"]
-def get(u, h, n=None, t=15):
-    r = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", **(h or {})}); s = time.time()
-    with urllib.request.urlopen(r, timeout=t) as f: b = f.read(n) if n else f.read(); return b, round(time.time() - s, 2), f.geturl()
-def probe(job):
-    n, k, s = job; o = {"n": n, "k": k, "u": s["url"][:95]}
-    try:
-        b, o["t"], u = get(s["url"], s.get("headers"), 300000); t = b.decode("utf-8", "replace")
-        if "#EXTM3U" not in t: o["e"] = "not hls: " + t[:40].replace("\n", " "); return o
-        v = re.findall(r"#EXT-X-STREAM-INF:([^\n]*)\n+([^\n#]+)", t); o["variants"] = [(int((re.search(r"[:,]BANDWIDTH=(\d+)", ":" + a) or [0, 0])[1]) // 1000, (re.search(r"RESOLUTION=\d+x(\d+)", a) or [0, 0])[1]) for a, _ in v]
-        o["audio_media"] = len(re.findall(r"#EXT-X-MEDIA:[^\n]*TYPE=AUDIO[^\n]*URI=", t))
-        if v:
-            i = max(range(len(v)), key=lambda x: o["variants"][x][0]); b, o["t2"], u = get(urljoin(u, v[i][1].strip()), s.get("headers")); t = b.decode("utf-8", "replace")
-        o["seg_s"] = re.findall(r"#EXTINF:([\d.]+)", t)[-1:]; segs = [l for l in t.splitlines() if l and l[0] != "#"]; o["nseg"] = len(segs)
-        b, o["t3"], _ = get(urljoin(u, segs[-1].strip()), s.get("headers"), None, 25); o["seg_kb"] = len(b) // 1024
-    except Exception as e: o["e"] = repr(e)[:90]
+def run(job):
+    n, k, s = job; src = s["url"] + ("|" + urlencode(s["headers"]) if s.get("headers") else ""); o = {"n": n, "k": k}
+    a = lc.live_stream(src, 12)
+    if not a: o["r"] = "dead"; return o
+    o["r"] = "native" if a[1] else "adaptive"; o["changed"] = a[0] != src; o["u"] = a[0][:120]
+    if a[1]:
+        try:
+            u, h = lc.split_headers(a[0]); f = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": lc.DEFAULT_USER_AGENT, **h}), timeout=15); t = f.read(600000).decode("utf-8", "replace")
+            seg = [l for l in t.splitlines() if l and l[0] != "#"]; o["media"] = "#EXTINF" in t
+            g = urllib.request.urlopen(urllib.request.Request(urljoin(f.geturl(), seg[-1].strip()), headers={"User-Agent": lc.DEFAULT_USER_AGENT, **h}), timeout=15); o["seg"] = len(g.read(2000)) > 1000
+        except Exception as e: o["e"] = repr(e)[:80]
     return o
-jobs = [(c["name"], k, s) for c in C for k, s in enumerate(c["streams"]) if not s.get("drm") and ".m3u8" in s["url"]]
+jobs = [(c["name"], k, s) for c in C for k, s in enumerate(c["streams"]) if not s.get("drm") and lc.is_direct_stream(s["url"]) and ".m3u8" in s["url"]]
 with ThreadPoolExecutor(24) as p:
-    for r in p.map(probe, jobs): print("DIAG", json.dumps(r, ensure_ascii=False), flush=True)
+    for r in p.map(run, jobs): print("DIAG", json.dumps(r, ensure_ascii=False), flush=True)
