@@ -1,6 +1,6 @@
 name: Update live channel data
 
-# Pull the maintained upstreams (komhsgr M3U + Twilight0 gist JSON), apply live/overrides.json,
+# Pull the maintained upstreams (komhsgr M3U + AliveGR channel JSON), apply live/overrides.json,
 # and commit live/gr_ch.json + live/greek.m3u. Runs on GitHub's network, which can reach the
 # Greek CDNs and probe stream URLs. The add-on fetches these files from raw.githubusercontent.
 

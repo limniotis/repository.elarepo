@@ -8,18 +8,24 @@ depending on Enhance hosting.
 
 Runs on GitHub Actions (see .github/workflows/update-live.yml), whose runner can reach the
 Greek CDNs and probe stream URLs - something the dev sandbox cannot. Writes live/gr_ch.json
-(the rich channel list, passed through from the gist) and live/greek.m3u (the playlist, with
+(the rich channel list, best stream first) and live/greek.m3u (the playlist, with
 overrides applied). The workflow commits whatever changed.
 
-ponytail: overrides only touch the M3U. The JSON is passed through verbatim - it is the
-upstream author's maintained list; the add-on merges the M3U on top for the extras and fixes.
+Overrides only touch the M3U; the add-on merges it on top of the JSON for the extras and fixes.
+
+Upstream switched every channel from one 'url' to a list of 'streams' in October 2026. Both are
+written: 'streams' for add-on 2.0.17+, and 'url'/'headers'/'drm' of the best stream for older
+installs, which crash without them.
 """
 
 import json
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = __file__.rsplit("/", 1)[0]
+# The upstream add-on reads its API since 3.0.0~beta7; the gist it used before is the fallback.
+API_JSON = "https://api.alivegr.app/v1/channels"
 GIST_JSON = "https://gist.githubusercontent.com/Twilight0/c52b15df1d738d01a84a4d46ff74b4bf/raw/gr_ch.json"
 KOMHSGR_M3U = "https://raw.githubusercontent.com/komhsgr/m3u/refs/heads/main/Greekstreamtv.m3u"
 UA = "Mozilla/5.0 (iparho-live-updater)"
@@ -32,13 +38,14 @@ def fetch(url, binary=False, timeout=30):
     return data if binary else data.decode("utf-8", "replace")
 
 
-def reachable(url, timeout=12):
-    """True if the URL answers < 400 with a non-empty body. Best effort - a geo-locked
-    stream can still 403 from a US runner, which just means we can't confirm it here."""
+def reachable(url, timeout=12, headers=None):
+    """True if the URL answers < 400 with a non-empty body that is not a web page. Best effort -
+    a geo-locked stream can still 403 from a US runner, which just means we can't confirm it here."""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status < 400 and bool(r.read(64))
+            page = "text/html" in r.headers.get("Content-Type", "").lower()
+            return r.status < 400 and bool(r.read(64)) and not page
     except Exception as exc:
         print("    probe fail:", url, "->", repr(exc))
         return False
@@ -51,6 +58,39 @@ def first_working(candidates):
             return url
         print("    dead:", url)
     return None
+
+
+def fetch_channels():
+    """The first upstream list that still has playable channels; a format change fails the run."""
+    for url in (API_JSON, GIST_JSON):
+        try:
+            data = json.loads(fetch(url))
+            data["updated"]
+            data["channels"] = [c for c in data["channels"] if c.get("streams")]
+        except Exception as exc:
+            print("    unusable:", url, "->", repr(exc))
+            continue
+        if data["channels"]:
+            print("    using:", url, "updated", data["updated"], "channels", len(data["channels"]))
+            return data
+        print("    no channel with streams:", url)
+    raise SystemExit("no usable channel list upstream; keeping the committed one")
+
+
+def best_first(channels, probe=reachable):
+    """Order each channel's streams: answering ones first, then non-DRM; ties keep upstream's order."""
+    streams = [s for c in channels for s in c["streams"]]
+    with ThreadPoolExecutor(32) as pool:
+        alive = list(pool.map(lambda s: probe(s["url"], headers=s.get("headers")), streams))
+    rank = {id(s): (not ok, bool(s.get("drm"))) for s, ok in zip(streams, alive)}
+    print("    streams answering:", sum(alive), "of", len(streams), "| channels with one:",
+          sum(any(not rank[id(s)][0] for s in c["streams"]) for c in channels), "of", len(channels))
+
+    for channel in channels:
+        channel["streams"].sort(key=lambda s: rank[id(s)])
+        best = channel["streams"][0]
+        channel.update(url=[best["url"]], headers=best.get("headers"), drm=best.get("drm"),
+                       website=channel.get("website") or "None", info=channel.get("info") or "")
 
 
 def m3u_entries(text):
@@ -113,10 +153,11 @@ def apply_overrides(m3u_text, overrides):
 def main():
     overrides = json.load(open(HERE + "/overrides.json", encoding="utf-8"))
 
-    print("Fetching gist JSON...")
-    gr_ch = fetch(GIST_JSON)
-    json.loads(gr_ch)  # validate; a broken gist must fail the run, not commit garbage
-    open(HERE + "/gr_ch.json", "w", encoding="utf-8").write(gr_ch)
+    print("Fetching channel JSON...")
+    channels = fetch_channels()
+    best_first(channels["channels"])
+    with open(HERE + "/gr_ch.json", "w", encoding="utf-8") as handle:
+        json.dump(channels, handle, ensure_ascii=False, indent=1)
 
     print("Fetching komhsgr M3U...")
     m3u = fetch(KOMHSGR_M3U)
