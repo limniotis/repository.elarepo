@@ -211,8 +211,6 @@ https://srv.streamserver.gr:3451/stream/play.m3u8
 https://2-fss-1.streamhoster.com/pl_148/amlst:203374-5434856/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/umm0f3K.png",STENT TV
 https://live.stent.net.gr/mistserver/hls/obsteliko/index.m3u8
-#EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/6nNNRoS.png",ELLINIKOS FM
-https://rtmp.win:3603/live/ellinikosfmlive.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://imgur.com/tZnziRp",NS TV
 https://rtmp.win:3882/live/nstv7live.m3u
 #EXTINF:-1 group-title="WEB" tvg-logo="https://imgur.com/cdT9deo",XALASTRA TV

@@ -3242,17 +3242,17 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews1.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "http://195.130.122.21:8081/ert/ertplay4-gr/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.mpd",
+     "drm": null,
+     "headers": null
+    },
+    {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -3265,7 +3265,7 @@
    "info": "30093",
    "website": "https://www.ert.gr/",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8"
+    "http://195.130.122.21:8081/ert/ertplay4-gr/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -3486,12 +3486,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/egnatia_3.webp",
    "streams": [
     {
-     "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8",
+     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
+     "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8",
      "drm": null,
      "headers": null
     },
@@ -3504,7 +3504,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8"
+    "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd"
    ],
    "headers": null,
    "drm": null
@@ -3844,25 +3844,6 @@
    "website": "None",
    "url": [
     "https://video.streams.ovh:8081/notos/index.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "ORTHODOXIA RADIO",
-   "group": "Web TV",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/orthodoxia.webp",
-   "streams": [
-    {
-     "url": "https://www.twitch.tv/orthodoxiaradio",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://www.twitch.tv/orthodoxiaradio"
    ],
    "headers": null,
    "drm": null
@@ -4296,12 +4277,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tv5monde.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -4319,7 +4300,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd"
    ],
    "headers": null,
    "drm": null
@@ -5112,78 +5093,6 @@
    "drm": null
   },
   {
-   "name": "ERT 90S RADIO",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp",
-   "streams": [
-    {
-     "url": "https://radio.siliconweb.com/radio/radio90s-video/chunks.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://radio.siliconweb.com/radio/radio90s-video/manifest.mpd",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://radio.siliconweb.com/radio/radio90s-video/chunks.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "ERT VINTAGE RADIO",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp",
-   "streams": [
-    {
-     "url": "https://radio.siliconweb.com/radio/vintage-radio-video/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://radio.siliconweb.com/radio/vintage-radio-video/manifest.mpd",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://radio.siliconweb.com/radio/vintage-radio-video/playlist.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "ERT 80S RADIO",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp",
-   "streams": [
-    {
-     "url": "https://radio.siliconweb.com/radio/radio80s-video/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://radio.siliconweb.com/radio/radio80s-video/manifest.mpd",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://radio.siliconweb.com/radio/radio80s-video/playlist.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
    "name": "BEST OF  80S",
    "group": "Music",
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof80s2.webp",
@@ -5632,54 +5541,6 @@
    "drm": null
   },
   {
-   "name": "ONAR RADIO",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/onar.webp",
-   "streams": [
-    {
-     "url": "https://stream.onarradio.com/hls/onartv.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://live20.bozztv.com/akamaissh101/ssh101/onarradiotv/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://stream.onarradio.com/hls/onartv.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "ERT NOW HITS RADIO",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp",
-   "streams": [
-    {
-     "url": "https://radio.siliconweb.com/radio/hits-radio-video/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://radio.siliconweb.com/radio/hits-radio-video/manifest.mpd",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://radio.siliconweb.com/radio/hits-radio-video/playlist.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
    "name": "PLAY TV",
    "group": "Music",
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/playtv5.webp",
@@ -5747,29 +5608,6 @@
    "drm": null
   },
   {
-   "name": "ELLINIKOS FM",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ellinikos.webp",
-   "streams": [
-    {
-     "url": "https://rtmp.win:3603/live/ellinikosfmlive.m3u8",
-     "drm": null,
-     "headers": {
-      "Referer": "https://rtmp.win/"
-     }
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://rtmp.win:3603/live/ellinikosfmlive.m3u8"
-   ],
-   "headers": {
-    "Referer": "https://rtmp.win/"
-   },
-   "drm": null
-  },
-  {
    "name": "DANCE TV",
    "group": "Music",
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dancetv.webp",
@@ -5803,30 +5641,6 @@
    "website": "None",
    "url": [
     "https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "KLIK FM",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kliktv.webp",
-   "streams": [
-    {
-     "url": "https://cdns.istoikona.com/klikfmcy/klikfmcyprus/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://cdn.onestreaming.com/klikfmcy/klikfmcyprus/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://cdns.istoikona.com/klikfmcy/klikfmcyprus/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -5946,78 +5760,6 @@
    "website": "None",
    "url": [
     "https://www.twitch.tv/hotbeatstv"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "TOMORROWLAND TV",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tmr1.webp",
-   "streams": [
-    {
-     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=UX38PTCabzM",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://www.youtube.com/@tomorrowland/live",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "RADIO EIRHNH TV",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/radioeirhnh.webp",
-   "streams": [
-    {
-     "url": "https://nasos.24hosting.gr:3580/live/nasoslive.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://eu1.vectromdigital.com:1936/radioeirhnh1/radioeirhnh1/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://nasos.24hosting.gr:3580/live/nasoslive.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
-   "name": "RADIO BLACKMAN",
-   "group": "Music",
-   "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/blackman.webp",
-   "streams": [
-    {
-     "url": "https://rtmp.win:3830/live/blackmanlive.m3u8",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://rtmp.win:3830/live/blackmanlive.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -6985,30 +6727,6 @@
    "drm": null
   },
   {
-   "name": "ONAR TV",
-   "group": "Music",
-   "logo": "https://assets.greektv.app/logos/onar.png",
-   "streams": [
-    {
-     "url": "https://stream.onarradio.com/hls/onartv.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://live20.bozztv.com/akamaissh101/ssh101/onarradiotv/playlist.m3u8",
-     "drm": null,
-     "headers": null
-    }
-   ],
-   "info": "30093",
-   "website": "None",
-   "url": [
-    "https://stream.onarradio.com/hls/onartv.m3u8"
-   ],
-   "headers": null,
-   "drm": null
-  },
-  {
    "name": "TOP WEB TV",
    "group": "Music",
    "logo": "https://assets.greektv.app/logos/topwebtv.png",
@@ -7555,17 +7273,17 @@
    "logo": "https://assets.greektv.app/logos/tv5.png",
    "streams": [
     {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -7578,7 +7296,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
    ],
    "headers": null,
    "drm": null
