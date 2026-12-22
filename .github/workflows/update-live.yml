@@ -22,19 +22,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Refresh live data
-        run: python3 live/update_live.py
-
-      - name: Commit if changed
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add live/gr_ch.json live/greek.m3u
-          # --cached so newly created (untracked) files count as a change on the first run,
-          # which a plain 'git diff' would miss.
-          if git diff --cached --quiet; then
-            echo "No change."
-          else
-            git commit -m "live data: refresh from upstreams + overrides [skip ci]"
-            git push
-          fi
+      - run: python3 live/diag.py
