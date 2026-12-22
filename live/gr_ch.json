@@ -185,6 +185,11 @@
      }
     },
     {
+     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "https://spark3.smart-tv-data.com/megaHD/megaHD/manifest.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -192,11 +197,6 @@
        "1953b16b7ad3bc70f0e93c00bf1f3730": "8bbe3b7e70f95e8e29ba3c204f98ead5"
       }
      ],
-     "headers": null
-    },
-    {
-     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
-     "drm": null,
      "headers": null
     },
     {
@@ -3242,17 +3242,17 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews1.webp",
    "streams": [
     {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "http://195.130.122.21:8081/ert/ertplay4-gr/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -3265,7 +3265,7 @@
    "info": "30093",
    "website": "https://www.ert.gr/",
    "url": [
-    "http://195.130.122.21:8081/ert/ertplay4-gr/playlist.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -4277,12 +4277,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tv5monde.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
      "drm": null,
      "headers": null
     },
@@ -4300,7 +4300,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
    ],
    "headers": null,
    "drm": null
