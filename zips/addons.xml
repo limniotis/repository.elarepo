@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.iparhotv" name="IPARHO TV" version="2.0.19" provider-name="elar3">
+<addon id="plugin.video.iparhotv" name="IPARHO TV" version="2.0.20" provider-name="elar3">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="resource.images.iparhotv.artwork" version="1.0.4"/>
@@ -37,7 +37,10 @@ Kindly note that IPARHO TV is not an official part of the media player you are r
         <forum>https://repo.elarepo.org/</forum>
         <source>https://repo.elarepo.org/</source>
         <website>https://repo.elarepo.org/</website>
-        <news>+ [COLOR green]2.0.19[/COLOR]
+        <news>+ [COLOR green]2.0.20[/COLOR]
+- TV guide: "PVR manager is starting up 0%" - IPTV Simple Client is now set up by itself as soon as it is switched on, also when the setup was never run
+- TV guide: if Kodi still shows no channels after a while, the setup is repeated once and a message says what is wrong
++ [COLOR green]2.0.19[/COLOR]
 - Live TV: Back opens a small channel list on the left while the channel keeps playing; select switches, Right keeps watching, Back again stops. Films and other add-ons keep the normal Back
 - Live TV: channels sent in several qualities (STAR, SKAI, MEGA, ALPHA...) open much faster - one quality is chosen first, instead of Kodi loading a piece of each
 - TV guide: "PVR manager is starting up 0%" repairs itself when Kodi starts or this update is installed, without running the setup again
