@@ -3486,11 +3486,6 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/egnatia_3.webp",
    "streams": [
     {
-     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8",
      "drm": null,
      "headers": null
@@ -3499,12 +3494,17 @@
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
      "drm": null,
      "headers": null
+    },
+    {
+     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
+     "drm": null,
+     "headers": null
     }
    ],
    "info": "30093",
    "website": "None",
    "url": [
-    "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd"
+    "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -3616,12 +3616,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp",
    "streams": [
     {
-     "url": "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd",
+     "url": "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8",
      "drm": null,
      "headers": null
     }
@@ -3629,7 +3629,7 @@
    "info": "30093",
    "website": "https://24news.bcimedia.net/",
    "url": [
-    "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd"
    ],
    "headers": null,
    "drm": null
@@ -3787,12 +3787,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/imetv_2.webp",
    "streams": [
     {
-     "url": "https://diavlos1.cnt.grnet.gr/grnet-imewebtv/imewebtv.sdp/playlist.m3u8",
+     "url": "https://theagenis.fhw.gr:4433/hls/maintv/index.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://theagenis.fhw.gr:4433/hls/maintv/index.m3u8",
+     "url": "https://diavlos1.cnt.grnet.gr/grnet-imewebtv/imewebtv.sdp/playlist.m3u8",
      "drm": null,
      "headers": null
     }
@@ -3800,7 +3800,7 @@
    "info": "30093",
    "website": "http://tv.ime.gr/",
    "url": [
-    "https://diavlos1.cnt.grnet.gr/grnet-imewebtv/imewebtv.sdp/playlist.m3u8"
+    "https://theagenis.fhw.gr:4433/hls/maintv/index.m3u8"
    ],
    "headers": null,
    "drm": null
