@@ -3616,12 +3616,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd",
+     "url": "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd",
      "drm": null,
      "headers": null
     }
@@ -3629,7 +3629,7 @@
    "info": "30093",
    "website": "https://24news.bcimedia.net/",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd"
+    "http://alex9954094.ddns.net:2052/live/test/test/181.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -4277,12 +4277,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tv5monde.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -4300,7 +4300,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd"
    ],
    "headers": null,
    "drm": null
