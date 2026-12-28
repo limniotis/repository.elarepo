@@ -185,11 +185,6 @@
      }
     },
     {
-     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://spark3.smart-tv-data.com/megaHD/megaHD/manifest.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -197,6 +192,11 @@
        "1953b16b7ad3bc70f0e93c00bf1f3730": "8bbe3b7e70f95e8e29ba3c204f98ead5"
       }
      ],
+     "headers": null
+    },
+    {
+     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
+     "drm": null,
      "headers": null
     },
     {
@@ -670,17 +670,17 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports3_2.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "http://195.130.122.21:8081/ert/ertplay3-gr/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.mpd",
+     "drm": null,
+     "headers": null
+    },
+    {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -703,7 +703,7 @@
    "info": "30093",
    "website": "https://www.ert.gr/",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8"
+    "http://195.130.122.21:8081/ert/ertplay3-gr/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -892,11 +892,6 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports_3.webp",
    "streams": [
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports5/default/index.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/drm/index.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -905,15 +900,25 @@
       }
      ],
      "headers": null
+    },
+    {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports5/default/index.mpd",
+     "drm": null,
+     "headers": null
     }
    ],
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports5/default/index.mpd"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/drm/index.mpd"
    ],
    "headers": null,
-   "drm": null
+   "drm": [
+    "org.w3.clearkey",
+    {
+     "1913a658b6e05899a6271853526f46ed": "ebe44d1f3d022cb92bf6681907ec4926"
+    }
+   ]
   },
   {
    "name": "ACTION 24",
@@ -2509,12 +2514,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/madeinhollywood.webp",
    "streams": [
     {
-     "url": "https://iptv.nickstamp93.workers.dev/api/twitter/1YqxolEgWQzKv?url=1",
+     "url": "https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8",
+     "url": "https://iptv.nickstamp93.workers.dev/api/twitter/1YqxolEgWQzKv?url=1",
      "drm": null,
      "headers": null
     }
@@ -2522,7 +2527,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://iptv.nickstamp93.workers.dev/api/twitter/1YqxolEgWQzKv?url=1"
+    "https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -3491,12 +3496,12 @@
      "headers": null
     },
     {
-     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
+     "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
      "drm": null,
      "headers": null
     }
@@ -4469,12 +4474,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertworld_3.webp",
    "streams": [
     {
-     "url": "https://ertflix.ascdn.broadpeak.io/ertlive/ertworldc/default/index.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
+     "url": "https://ertflix.ascdn.broadpeak.io/ertlive/ertworldc/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -4487,7 +4492,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://ertflix.ascdn.broadpeak.io/ertlive/ertworldc/default/index.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd"
    ],
    "headers": null,
    "drm": null
@@ -5117,12 +5122,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof90s2.webp",
    "streams": [
     {
-     "url": "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8",
+     "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88884595/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884595&ads.xumo_streamId=88884595&declaredCC1Language=en&ads.caid=Stingray90s&ads.csid=tcl2_us_Stingray90s_ssai&ads.xumo_ifaType=[IFA_TYPE]&ads.xumo_ifa=[IFA]&ads.appName=[APP_NAME]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[TCL_APP_BUNDLE]&ads.genre=Action,Adventure,Comedy,Crime,Drama,Family,Fantasy,Horror,Mystery,Romance,Sci-Fi,Thriller,War,Western,Superhero&ads._fw_content_category=IAB1-6&ads._fw_content_genre=music&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_h_x_country=US&ads._fw_player_width=[PLAYER_WIDTH]&ads._fw_player_height=[PLAYER_HEIGHT]&ads.xumo_contentId=3760&ads.xumo_contentName=Stingray90sUS&ads.xumo_providerId=3760&ads.xumo_providerName=Stingray90sUS&ads.xumo_channelName=Stingray90sUS&ads._fw_app_store_url=[TCL_APP_STORE_URL]",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88884595/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884595&ads.xumo_streamId=88884595&declaredCC1Language=en&ads.caid=Stingray90s&ads.csid=tcl2_us_Stingray90s_ssai&ads.xumo_ifaType=[IFA_TYPE]&ads.xumo_ifa=[IFA]&ads.appName=[APP_NAME]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[TCL_APP_BUNDLE]&ads.genre=Action,Adventure,Comedy,Crime,Drama,Family,Fantasy,Horror,Mystery,Romance,Sci-Fi,Thriller,War,Western,Superhero&ads._fw_content_category=IAB1-6&ads._fw_content_genre=music&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_h_x_country=US&ads._fw_player_width=[PLAYER_WIDTH]&ads._fw_player_height=[PLAYER_HEIGHT]&ads.xumo_contentId=3760&ads.xumo_contentName=Stingray90sUS&ads.xumo_providerId=3760&ads.xumo_providerName=Stingray90sUS&ads.xumo_channelName=Stingray90sUS&ads._fw_app_store_url=[TCL_APP_STORE_URL]",
+     "url": "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8",
      "drm": null,
      "headers": null
     },
@@ -5135,7 +5140,7 @@
    "info": "30093",
    "website": "None",
    "url": [
-    "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8"
+    "https://d3f4oii5n0oeqi.cloudfront.net/11701/88884595/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884595&ads.xumo_streamId=88884595&declaredCC1Language=en&ads.caid=Stingray90s&ads.csid=tcl2_us_Stingray90s_ssai&ads.xumo_ifaType=[IFA_TYPE]&ads.xumo_ifa=[IFA]&ads.appName=[APP_NAME]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[TCL_APP_BUNDLE]&ads.genre=Action,Adventure,Comedy,Crime,Drama,Family,Fantasy,Horror,Mystery,Romance,Sci-Fi,Thriller,War,Western,Superhero&ads._fw_content_category=IAB1-6&ads._fw_content_genre=music&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_h_x_country=US&ads._fw_player_width=[PLAYER_WIDTH]&ads._fw_player_height=[PLAYER_HEIGHT]&ads.xumo_contentId=3760&ads.xumo_contentName=Stingray90sUS&ads.xumo_providerId=3760&ads.xumo_providerName=Stingray90sUS&ads.xumo_channelName=Stingray90sUS&ads._fw_app_store_url=[TCL_APP_STORE_URL]"
    ],
    "headers": null,
    "drm": null
@@ -7225,12 +7230,12 @@
      "headers": null
     },
     {
-     "url": "http://alex9954094.ddns.net:2052/live/test/test/83.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd",
+     "url": "http://alex9954094.ddns.net:2052/live/test/test/83.m3u8",
      "drm": null,
      "headers": null
     }
