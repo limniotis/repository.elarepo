@@ -592,11 +592,6 @@
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/drm/index.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -604,6 +599,11 @@
        "ed46829be8395fe1aa89cb488445e44c": "687873c408f827c532bef9ccca5bcba0"
       }
      ],
+     "headers": null
+    },
+    {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.mpd",
+     "drm": null,
      "headers": null
     },
     {
@@ -670,17 +670,17 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports3_2.webp",
    "streams": [
     {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "http://195.130.122.21:8081/ert/ertplay3-gr/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8",
      "drm": null,
      "headers": null
     },
@@ -703,7 +703,7 @@
    "info": "30093",
    "website": "https://www.ert.gr/",
    "url": [
-    "http://195.130.122.21:8081/ert/ertplay3-gr/playlist.m3u8"
+    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -3491,6 +3491,11 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/egnatia_3.webp",
    "streams": [
     {
+     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8",
      "drm": null,
      "headers": null
@@ -3499,17 +3504,12 @@
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
      "drm": null,
      "headers": null
-    },
-    {
-     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
-     "drm": null,
-     "headers": null
     }
    ],
    "info": "30093",
    "website": "None",
    "url": [
-    "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8"
+    "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd"
    ],
    "headers": null,
    "drm": null
@@ -4195,17 +4195,17 @@
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.m3u8",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "http://alex9954094.ddns.net:2052/live/test/test/83.m3u8",
      "drm": null,
      "headers": null
     },
     {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd",
+     "drm": null,
+     "headers": null
+    },
+    {
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.m3u8",
      "drm": null,
      "headers": null
     }
@@ -7230,12 +7230,12 @@
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd",
+     "url": "http://alex9954094.ddns.net:2052/live/test/test/83.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "http://alex9954094.ddns.net:2052/live/test/test/83.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd",
      "drm": null,
      "headers": null
     }
