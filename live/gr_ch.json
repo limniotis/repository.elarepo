@@ -185,6 +185,11 @@
      }
     },
     {
+     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
+     "drm": null,
+     "headers": null
+    },
+    {
      "url": "https://spark3.smart-tv-data.com/megaHD/megaHD/manifest.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -192,11 +197,6 @@
        "1953b16b7ad3bc70f0e93c00bf1f3730": "8bbe3b7e70f95e8e29ba3c204f98ead5"
       }
      ],
-     "headers": null
-    },
-    {
-     "url": "https://lb.cdn.vindral.com/api/v2/connect/?channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670",
-     "drm": null,
      "headers": null
     },
     {
@@ -558,11 +558,6 @@
      "headers": null
     },
     {
-     "url": "https://cdn3.smart-tv-data.com/vid/ertnews/manifest.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/drm/index.mpd",
      "drm": [
       "org.w3.clearkey",
@@ -570,6 +565,11 @@
        "f56d78717a7a5b77a6a996670bed6da9": "2bee2be495ce59492dfff99015c62be0"
       }
      ],
+     "headers": null
+    },
+    {
+     "url": "https://cdn3.smart-tv-data.com/vid/ertnews/manifest.mpd",
+     "drm": null,
      "headers": null
     }
    ],
@@ -3491,11 +3491,6 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/egnatia_3.webp",
    "streams": [
     {
-     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
-     "drm": null,
-     "headers": null
-    },
-    {
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8",
      "drm": null,
      "headers": null
@@ -3504,12 +3499,17 @@
      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
      "drm": null,
      "headers": null
+    },
+    {
+     "url": "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd",
+     "drm": null,
+     "headers": null
     }
    ],
    "info": "30093",
    "website": "None",
    "url": [
-    "https://cdn5.smart-tv-data.com/local/egnatiatv_i/manifest.mpd"
+    "https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -4764,12 +4764,12 @@
    "logo": "https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/sigma_2.webp",
    "streams": [
     {
-     "url": "https://sl3.sigmatv.com/hls/live.m3u8",
+     "url": "https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8",
+     "url": "https://sl3.sigmatv.com/hls/live.m3u8",
      "drm": null,
      "headers": null
     },
@@ -4787,7 +4787,7 @@
    "info": "30093",
    "website": "https://www.sigmatv.com/home",
    "url": [
-    "https://sl3.sigmatv.com/hls/live.m3u8"
+    "https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8"
    ],
    "headers": null,
    "drm": null
@@ -7283,12 +7283,12 @@
      "headers": null
     },
     {
-     "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8",
+     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
      "drm": null,
      "headers": null
     },
     {
-     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.mpd",
+     "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8",
      "drm": null,
      "headers": null
     },
